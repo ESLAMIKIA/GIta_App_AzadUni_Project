@@ -42,10 +42,9 @@ The application features a modern dark interface, organized course categories, c
 
 
 
-<p align="center">
 (https://github.com/user-attachments/assets/6a022c23-9b4f-4fd6-b9c1-f27423176a87)
 
-</p>
+
 
 ---
 
