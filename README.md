@@ -40,7 +40,7 @@ The application features a modern dark interface, organized course categories, c
 
 ## 🖼️ Screenshots
 
-<!-- Add your screenshots here -->
+[<!-- Add your screenshots here -->](https://github.com/user-attachments/assets/6a022c23-9b4f-4fd6-b9c1-f27423176a87)
 
 <p align="center">
   <img src="YOUR_SCREENSHOT_LINK_1" width="250" />
