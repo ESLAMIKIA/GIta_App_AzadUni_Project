@@ -8,9 +8,6 @@
   <img src="https://img.shields.io/badge/Material%203-Design-purple?style=for-the-badge" />
 </p>
 
-<p align="center">
-  <b>A modern Android learning application built with Kotlin and Jetpack Compose.</b>
-</p>
 
 ---
 
